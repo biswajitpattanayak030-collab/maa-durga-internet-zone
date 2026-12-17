@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#7c1d3a">
+<title>Password Assistance | Maa Durga Internet Zone</title>
+<style>
+:root{--brand:#7c1d3a;--brand2:#a52a50;--ink:#202536;--muted:#687084;--line:#e8eaf0;--bg:#f5f6fa;--green:#168653}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.topbar{background:linear-gradient(115deg,#65152f,var(--brand2));color:white;padding:18px 20px;box-shadow:0 5px 20px #4b10231c}
+.wrap{max-width:1080px;margin:auto}.brand{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:14px;background:#fff;color:var(--brand);display:grid;place-items:center;font-size:25px;font-weight:900;box-shadow:0 3px 12px #0002}.brand h1{font-size:19px;letter-spacing:.4px;margin:0}.brand p{margin:3px 0 0;color:#f5dfe6;font-size:12px}
+main{max-width:1080px;margin:36px auto;padding:0 18px}.intro{text-align:center;margin-bottom:26px}.eyebrow{color:var(--brand);font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}.intro h2{font-size:clamp(25px,4vw,35px);margin:9px 0 8px}.intro p{margin:0;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:20px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 12px 35px #1b25400b}.card h3{margin:0 0 7px;font-size:19px}.sub{margin:0 0 22px;color:var(--muted);font-size:13px;line-height:1.6}
+label{display:block;font-size:13px;font-weight:700;margin:0 0 8px}.field{margin:0 0 17px}input,select,textarea{width:100%;border:1px solid #d9dce5;border-radius:10px;padding:13px 14px;font:inherit;font-size:14px;outline:none;background:#fff;color:var(--ink)}input:focus,select:focus{border-color:var(--brand2);box-shadow:0 0 0 3px #a52a5017}.hint{font-size:11px;color:var(--muted);margin-top:6px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border:0;border-radius:10px;background:linear-gradient(110deg,var(--brand),var(--brand2));color:white;padding:14px 18px;font-weight:750;font-size:14px;text-decoration:none;cursor:pointer;width:100%;box-shadow:0 7px 15px #7c1d3a25}.btn:hover{filter:brightness(1.06)}.privacy{font-size:11px;color:var(--muted);line-height:1.6;margin:14px 0 0;text-align:center}
+.side{display:grid;gap:16px}.info{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.info h4{margin:0 0 12px;font-size:15px}.step{display:flex;gap:11px;margin:13px 0}.num{flex:0 0 27px;height:27px;border-radius:50%;background:#f8eaf0;color:var(--brand);display:grid;place-items:center;font-size:12px;font-weight:800}.step p{margin:1px 0 0;font-size:12px;color:var(--muted);line-height:1.5}.contact{font-size:13px;line-height:1.9;color:var(--muted)}.contact strong{color:var(--ink)}.notice{background:#fff8e9;border:1px solid #f3dfb6;border-radius:12px;padding:13px 14px;color:#79551b;font-size:12px;line-height:1.6;margin-top:16px}
+footer{text-align:center;padding:26px 16px 34px;color:#7b8190;font-size:11px}.status{display:none;margin-top:14px;padding:12px;border-radius:10px;background:#eaf7f0;color:#126b41;font-size:12px;line-height:1.5}
+@media(max-width:760px){main{margin:25px auto}.layout{grid-template-columns:1fr}.card{padding:20px}.topbar{padding:15px}.brand h1{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap brand"><div class="logo" aria-hidden="true">MD</div><div><h1>MAA DURGA INTERNET ZONE</h1><p>Online Service & Password Assistance Portal</p></div></div></header>
+<main>
+  <section class="intro"><div class="eyebrow">Customer Support Portal</div><h2>Password Assistance</h2><p>Submit your application details and contact our support team for help.</p></section>
+  <div class="layout">
+    <section class="card">
+      <h3>Request Password Help</h3>
+      <p class="sub">Enter your application information below. Your request will be prepared in WhatsApp so our team can assist you.</p>
+      <form id="requestForm">
+        <div class="field"><label for="fullname">Your Name</label><input id="fullname" name="fullname" autocomplete="name" placeholder="Enter your full name" required maxlength="70"></div>
+        <div class="field"><label for="application">Application / Registration Number</label><input id="application" name="application" placeholder="Enter application number" required maxlength="60"></div>
+        <div class="field"><label for="service">Website / Service Name</label><input id="service" name="service" placeholder="Example: SAMS, OJEE, SSC, etc." required maxlength="80"></div>
+        <div class="field"><label for="mobile">Your Contact Number (optional)</label><input id="mobile" name="mobile" type="tel" inputmode="numeric" pattern="[0-9+\-\s]{8,18}" placeholder="Enter your mobile number"></div>
+        <button class="btn" type="submit">Send Request on WhatsApp <span aria-hidden="true">→</span></button>
+        <p class="privacy">Do not enter or send your current password, OTP, Aadhaar number, or banking details.</p>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+    <aside class="side">
+      <section class="info"><h4>How it works</h4>
+        <div class="step"><span class="num">1</span><p>Fill in your name, application number and service name.</p></div>
+        <div class="step"><span class="num">2</span><p>Tap “Send Request on WhatsApp”. WhatsApp will open with your request message.</p></div>
+        <div class="step"><span class="num">3</span><p>Send the message. Maa Durga Internet Zone will contact you to help.</p></div>
+      </section>
+      <section class="info"><h4>Contact & Shop Details</h4><div class="contact"><strong>Maa Durga Internet Zone</strong><br>Medical Road, Sheragada<br>Phone / WhatsApp: <strong>7326054978</strong></div><a class="btn" style="margin-top:14px" href="https://wa.me/917326054978" target="_blank" rel="noopener">Chat with Support</a></section>
+      <div class="notice"><strong>Important:</strong> This website currently sends requests through WhatsApp only. Automatic SMS, email, password reset, and live request tracking require a secure backend and official service-provider integration.</div>
+    </aside>
+  </div>
+</main>
+<footer>© <span id="year"></span> Maa Durga Internet Zone · Medical Road, Sheragada<br>Customer support portal</footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('requestForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = document.getElementById('fullname').value.trim();
+  const app = document.getElementById('application').value.trim();
+  const service = document.getElementById('service').value.trim();
+  const mobile = document.getElementById('mobile').value.trim();
+  if(!name || !app || !service){return;}
+  const message = [
+    'Password Assistance Request - Maa Durga Internet Zone',
+    '',
+    'Name: ' + name,
+    'Application / Registration Number: ' + app,
+    'Website / Service: ' + service,
+    'Contact Number: ' + (mobile || 'Not provided'),
+    '',
+    'Please guide me with password assistance.'
+  ].join('\n');
+  const url = 'https://wa.me/917326054978?text=' + encodeURIComponent(message);
+  document.getElementById('status').style.display = 'block';
+  document.getElementById('status').textContent = 'WhatsApp is opening with your request. Please review it and press Send in WhatsApp to submit.';
+  window.open(url, '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
